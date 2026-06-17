@@ -1,0 +1,15 @@
+# Compiled binary
+/torrent-tui
+/torrent-tui-app
+torrent-tui.exe
+
+# Build / test output
+*.out
+*.test
+dist/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.idea/
+.vscode/
